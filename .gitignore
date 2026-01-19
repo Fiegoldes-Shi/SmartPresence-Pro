@@ -1,0 +1,6 @@
+# Abaikan folder sampah Python
+__pycache__/
+*.pyc
+
+# Abaikan file sistem VS Code (opsional)
+.vscode/
