@@ -21,9 +21,9 @@ Menggunakan antarmuka modern (Dark Mode) berbasis CustomTkinter yang responsif d
 
 ## Screenshot Aplikasi
 
-[Tempat Screenshot Dashboard]
+<img width="1926" height="1308" alt="image" src="https://github.com/user-attachments/assets/320f0719-4608-4dc5-bacd-7749f247ce43" />
 
-[Tempat Screenshot Saat Scanning]
+<img width="1927" height="1310" alt="image" src="https://github.com/user-attachments/assets/621fa5bc-1ec3-4449-bee4-0562c3c796d7" />
 
 ## Cara Menjalankan
 
