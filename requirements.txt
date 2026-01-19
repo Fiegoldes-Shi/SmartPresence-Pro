@@ -1,0 +1,4 @@
+customtkinter
+opencv-contrib-python
+numpy
+pillow
